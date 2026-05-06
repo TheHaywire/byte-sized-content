@@ -163,16 +163,14 @@ Every new session, do this first:
 ## REPO SETUP (for new machines)
 
 ```bash
-git clone https://github.com/manankharbanda/byte-sized-content  # private repo
+git clone https://github.com/TheHaywire/byte-sized-content
 cd byte-sized-content
 ```
 
-Push this repo:
+Push updates:
 ```bash
 cd "C:\Users\manan\OneDrive\Desktop\byte-sized-content"
-git init
 git add .
-git commit -m "init: byte sized content repo"
-git remote add origin https://github.com/manankharbanda/byte-sized-content.git
-git push -u origin main
+git commit -m "issue-XX: [topic slug]"
+git push
 ```
